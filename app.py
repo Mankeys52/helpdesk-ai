@@ -29,12 +29,6 @@ st.set_page_config(
 
 DATA_PATH = Path(__file__).parent / "tickets.csv"
 
-# Fill these in before publishing. They are shown in the footer and legal notices only when set.
-OWNER_NAME = ""  # e.g. "Jane Doe" or "Example School"
-CONTACT_EMAIL = ""  # e.g. "privacy@example.com"; used for privacy and legal questions
-COPYRIGHT_YEAR = 2026
-NOTICES_UPDATED = "December 2026"
-
 EXPECTED_COUNTS = {
     "Technology": 30,
     "Billing": 30,
