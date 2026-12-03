@@ -1,6 +1,5 @@
 """HelpDesk AI: classify customer support requests with TF-IDF + Logistic Regression."""
 
-# Copyright (c) 2026 <owner name>. Add the licence you choose (for example MIT) in a LICENSE file.
 # Third-party software: Streamlit (Apache-2.0), pandas and scikit-learn (BSD-3-Clause).
 # Icons are based on Lucide (ISC licence): https://lucide.dev/license
 
